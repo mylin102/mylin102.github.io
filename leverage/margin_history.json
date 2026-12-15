@@ -356,5 +356,12 @@
     "taiex": 37028.171875,
     "normalized": 1133.3371234655372,
     "ratio": null
+  },
+  {
+    "date": "2026-12-15",
+    "margin": 4196.54018,
+    "taiex": NaN,
+    "normalized": null,
+    "ratio": null
   }
 ]
